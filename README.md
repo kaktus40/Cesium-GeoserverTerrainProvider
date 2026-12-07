@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Project Archived / Deprecated**
+> This repository is no longer maintained and has been superseded by:
+> - [cesiumjs-gdal-gpu-tiler](https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler) — GPU-accelerated GDAL to CesiumJS `quantized-mesh-1.0` terrain, 3D Tiles 1.1 & orthoimagery tiler
+> - [cesium-pmtiles](https://github.com/kaktus40/cesium-pmtiles) — Zero-backend PMTiles v3 client for CesiumJS
+
 cesium-GeoserverTerrainProvider
 ================
 
